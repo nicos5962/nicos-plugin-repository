@@ -24,6 +24,10 @@
       <title lang="EN">Play AVI</title>
       <desc lang="EN">Play the audio of AVI files, with tags from a Kodi NFO next to the file (priority) or read by ffprobe, the Discogs release id as album id and scanner-safe registration</desc>
     </plugin>
+    <plugin name="PlayCUE" version="1.2.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="27d827d32427e7276f59072f06cab6da9cc8a6c7" link="https://github.com/nicos5962/PlayCUE" icon="https://raw.githubusercontent.com/nicos5962/PlayCUE/main/HTML/EN/plugins/PlayCUE/html/images/icon.svg" url="https://github.com/nicos5962/PlayCUE/releases/download/v1.2.0/PlayCUE-1.2.0.zip">
+      <title lang="EN">Play CUE</title>
+      <desc lang="EN">Makes external cue sheets win over the embedded tags and embedded cue sheets of the files they reference: removes the albums, artists, genres and years that only come from those hidden files</desc>
+    </plugin>
     <plugin name="PlayDSD" version="1.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="1392168544b0fe6e86421a787721aa60c49dc78e" link="https://github.com/nicos5962/PlayDSD" icon="https://raw.githubusercontent.com/nicos5962/PlayDSD/main/HTML/EN/plugins/PlayDSD/html/images/icon.svg" url="https://github.com/nicos5962/PlayDSD/releases/download/v1.0/PlayDSD-1.0.zip">
       <title lang="EN">Play DSD</title>
       <desc lang="EN">Keeps different releases of the same album apart using the Discogs release id, and adds DSD (DSF and DFF) transcoding, with scanner-safe registration</desc>
