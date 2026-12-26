@@ -16,10 +16,6 @@
       <title lang="EN">Play AC3</title>
       <desc lang="EN">Play Dolby Digital (AC-3) files, with the Discogs release id as album id and scanner-safe registration</desc>
     </plugin>
-    <plugin name="PlayAPE" version="1.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="d3d916f91731e3722dcf9aa20aff782b41f1b0da" link="https://github.com/nicos5962/PlayAPE" icon="https://raw.githubusercontent.com/nicos5962/PlayAPE/main/HTML/EN/plugins/PlayAPE/html/images/icon.svg" url="https://github.com/nicos5962/PlayAPE/releases/download/v1.0/PlayAPE-1.0.zip">
-      <title lang="EN">Play APE</title>
-      <desc lang="EN">Play APE with embedded CUE support and scanner-safe registration</desc>
-    </plugin>
     <plugin name="PlayAVI" version="1.2.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="5be80ac200e1fc21f0105ccbea0124482e885154" link="https://github.com/nicos5962/PlayAVI" icon="https://raw.githubusercontent.com/nicos5962/PlayAVI/main/HTML/EN/plugins/PlayAVI/html/images/icon.svg" url="https://github.com/nicos5962/PlayAVI/releases/download/v1.2.0/PlayAVI-1.2.0.zip">
       <title lang="EN">Play AVI</title>
       <desc lang="EN">Play the audio of AVI files, with tags from a Kodi NFO next to the file (priority) or read by ffprobe, the Discogs release id as album id and scanner-safe registration</desc>
@@ -35,10 +31,6 @@
     <plugin name="PlayDVD" version="27.0.1" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="a2c32225e3cbde5cd63c0f04b6eb8fa078b138bf" link="https://github.com/nicos5962/PlayDVD" icon="https://raw.githubusercontent.com/nicos5962/PlayDVD/main/HTML/EN/plugins/PlayDVD/html/images/icon.svg" url="https://github.com/nicos5962/PlayDVD/releases/download/v27.0.1/PlayDVD-27.0.1.zip">
       <title lang="EN">Play DVD</title>
       <desc lang="EN">Play the audio titles of DVDs (VIDEO_TS folders, ISO images and VOB files) from the library, with one track per DVD title, tags from a Kodi NFO (priority) or the folder name, and a scanner of its own that finds new, changed and deleted discs</desc>
-    </plugin>
-    <plugin name="PlayFLAC" version="1.1" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="e19dfa76cea4495908463a0d6649e2c4e6156633" link="https://github.com/nicos5962/PlayFLAC" icon="https://raw.githubusercontent.com/nicos5962/PlayFLAC/main/HTML/EN/plugins/PlayFLAC/html/images/icon.svg" url="https://github.com/nicos5962/PlayFLAC/releases/download/v1.1/PlayFLAC-1.1.zip">
-      <title lang="EN">Play FLAC</title>
-      <desc lang="EN">Keeps different releases of the same album apart using the Discogs release id, with scanner-safe registration</desc>
     </plugin>
     <plugin name="PlayMKV" version="1.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="34f975acba707031ac3901080e3dd952a1e7873c" link="https://github.com/nicos5962/PlayMKV" icon="https://raw.githubusercontent.com/nicos5962/PlayMKV/main/HTML/EN/plugins/PlayMKV/html/images/icon.svg" url="https://github.com/nicos5962/PlayMKV/releases/download/v1.0/PlayMKV-1.0.zip">
       <title lang="EN">Play MKV</title>
@@ -87,10 +79,6 @@
     <plugin name="PlayWMA" version="1.1" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="77bfb0739d6a86dd482406cc8c5fd2f524543d62" link="https://github.com/nicos5962/PlayWMA" icon="https://raw.githubusercontent.com/nicos5962/PlayWMA/main/HTML/EN/plugins/PlayWMA/html/images/icon.svg" url="https://github.com/nicos5962/PlayWMA/releases/download/v1.1/PlayWMA-1.1.zip">
       <title lang="EN">Play WMA</title>
       <desc lang="EN">Keeps different releases of the same album apart using the Discogs release id, with scanner-safe registration</desc>
-    </plugin>
-    <plugin name="PlayWVP" version="1.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="3615cb7b044745a9076bea45b8c98c574a9313e5" link="https://github.com/nicos5962/PlayWVP" icon="https://raw.githubusercontent.com/nicos5962/PlayWVP/main/HTML/EN/plugins/PlayWVP/html/images/icon.svg" url="https://github.com/nicos5962/PlayWVP/releases/download/v1.0/PlayWVP-1.0.zip">
-      <title lang="EN">Play WVP</title>
-      <desc lang="EN">Play WVP with embedded CUE support and scanner-safe registration</desc>
     </plugin>
   </plugins>
 </extensions>
