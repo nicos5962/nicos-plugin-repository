@@ -32,7 +32,7 @@
       <title lang="EN">Play DSD</title>
       <desc lang="EN">Keeps different releases of the same album apart using the Discogs release id, and adds DSD (DSF and DFF) transcoding, with scanner-safe registration</desc>
     </plugin>
-    <plugin name="PlayDVD" version="2.0.0" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="3874be949ab2244a44dad3d2c0bbb6787b937eac" link="https://github.com/nicos5962/PlayDVD" icon="https://raw.githubusercontent.com/nicos5962/PlayDVD/main/HTML/EN/plugins/PlayDVD/html/images/icon.svg" url="https://github.com/nicos5962/PlayDVD/releases/download/v2.0.0/PlayDVD-2.0.0.zip">
+    <plugin name="PlayDVD" version="27.0.1" minTarget="9.0" maxTarget="*" category="tools" creator="nicos" sha="a2c32225e3cbde5cd63c0f04b6eb8fa078b138bf" link="https://github.com/nicos5962/PlayDVD" icon="https://raw.githubusercontent.com/nicos5962/PlayDVD/main/HTML/EN/plugins/PlayDVD/html/images/icon.svg" url="https://github.com/nicos5962/PlayDVD/releases/download/v27.0.1/PlayDVD-27.0.1.zip">
       <title lang="EN">Play DVD</title>
       <desc lang="EN">Play the audio titles of DVDs (VIDEO_TS folders, ISO images and VOB files) from the library, with one track per DVD title, tags from a Kodi NFO (priority) or the folder name, and a scanner of its own that finds new, changed and deleted discs</desc>
     </plugin>
